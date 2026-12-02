@@ -1,6 +1,6 @@
 # Hi, I'm Mazen Fraihat
 
-Senior Computer Science student at **Cal Poly Pomona** (graduating May 2027) and full-stack software engineer at **LinkTech Solutions**, where I build custom software for business clients. I build web apps with Next.js, TypeScript and Supabase, and I founded **[RoboILM](https://roboilm.com)**, a robotics and STEAM education program for kids, serving 150+ students across 7 locations in the U.S. and Jordan.
+Full-stack software engineer at **LinkTech Solutions**, where I build custom software for business clients, and Computer Science senior at **Cal Poly Pomona** (graduating May 2027). I build web apps with Next.js, TypeScript and Supabase, and I founded **[RoboILM](https://roboilm.com)**, a robotics and STEAM education program for kids, serving 150+ students across 7 locations in the U.S. and Jordan.
 
 - 🌐 Portfolio: [mazenfraihat.com](https://mazenfraihat.com)
 - 💼 LinkedIn: [linkedin.com/in/mazen-fraihat-905613293](https://www.linkedin.com/in/mazen-fraihat-905613293)
