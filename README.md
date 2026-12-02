@@ -12,7 +12,7 @@ Full-stack software engineer at **LinkTech Solutions**, where I build custom sof
 **Languages:** TypeScript, JavaScript, Java, Python, C++, SQL, Dart  
 **Web:** Next.js, React, Tailwind CSS, Node.js, Supabase, Stripe  
 **Mobile:** Flutter  
-**Testing & DevOps:** Vitest, JUnit, GitHub Actions (CI/CD), Docker  
+**Testing:** Vitest, JUnit  
 **Robotics & ML:** ROS 2, PX4, Gazebo, OpenCV, Jupyter  
 **Tools:** Git, GitHub, Vercel, Hostinger
 
@@ -20,7 +20,7 @@ Full-stack software engineer at **LinkTech Solutions**, where I build custom sof
 
 | Project | What it is | Stack |
 |---|---|---|
-| **RoboILM** (private) | Platform behind my robotics education program: teacher portal, Kanban sales CRM, and an Android app on Google Play that lets kids program ESP32 robots over Bluetooth. Tested and deployed with CI/CD | Next.js, TypeScript, Supabase, Flutter, GitHub Actions, Docker |
+| **RoboILM** (private) | Platform behind my robotics education program: teacher portal, Kanban sales CRM, and an Android app on Google Play that lets kids program ESP32 robots over Bluetooth. Unit and API tests with Vitest | Next.js, TypeScript, Supabase, Flutter |
 | [spot-reads-the-board](https://github.com/Mazenfraihat/spot-reads-the-board) | A Boston Dynamics Spot robot finds a whiteboard, flattens it, removes glare and extracts the writing (CS 5190 Computer Vision) | Python, OpenCV |
 | [ai-learning-study](https://github.com/Mazenfraihat/ai-learning-study) | ML study of how AI-assisted learning habits relate to student GPA | Python, Jupyter |
 | [autoglo](https://github.com/Mazenfraihat/autoglo) | Client website for Auto Glo Mobile Detailing | Next.js, TypeScript, Tailwind |
